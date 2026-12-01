@@ -4,64 +4,202 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Terms of Use – Funtro</title>
+<style>
+  :root {
+    --canvas: #F6F4F1;
+    --ink: #15171F;
+    --muted: #6B6F7B;
+    --line: #EDEAE6;
+    --accent: #E63946;
+    --coral: #FF7A59;
+    --hero: linear-gradient(135deg, #1B1E2B, #343A5C);
+    --brand: linear-gradient(135deg, #E63946, #FF7A59);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: ui-rounded, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--canvas);
+    color: var(--ink);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  header.hero {
+    background: var(--hero);
+    color: #fff;
+    padding: 28px 20px 64px;
+  }
+  .topbar {
+    max-width: 760px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .brand {
+    font-weight: 800;
+    font-size: 1.25rem;
+    letter-spacing: -0.02em;
+    background: var(--brand);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  nav a {
+    color: rgba(255,255,255,.78);
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: .95rem;
+    font-weight: 600;
+  }
+  nav a:hover, nav a[aria-current="page"] { color: #fff; }
+  .hero h1 {
+    max-width: 760px;
+    margin: 36px auto 6px;
+    font-size: 2.2rem;
+    letter-spacing: -0.02em;
+  }
+  .hero p.meta {
+    max-width: 760px;
+    margin: 0 auto;
+    color: rgba(255,255,255,.7);
+    font-size: .95rem;
+  }
+  main.card {
+    max-width: 760px;
+    margin: -36px auto 48px;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 14px 40px rgba(0,0,0,.08);
+    padding: 40px 44px;
+  }
+  .toc {
+    background: var(--canvas);
+    border-radius: 14px;
+    padding: 18px 22px;
+    margin-bottom: 28px;
+  }
+  .toc strong { display: block; margin-bottom: 6px; font-size: .9rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 28px; }
+  .toc li { margin: 2px 0; }
+  h2 {
+    font-size: 1.2rem;
+    margin: 34px 0 10px;
+    padding-left: 12px;
+    border-left: 4px solid var(--accent);
+    scroll-margin-top: 16px;
+  }
+  p, li { color: #2B2E38; }
+  ul { padding-left: 20px; }
+  a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer {
+    max-width: 760px;
+    margin: 0 auto 40px;
+    padding: 0 20px;
+    color: var(--muted);
+    font-size: .85rem;
+  }
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 1.7rem; }
+    main.card { margin: -24px 12px 32px; padding: 24px 20px; border-radius: 16px; }
+    .toc ol { columns: 1; }
+    nav a { margin-left: 12px; }
+  }
+</style>
 </head>
 <body>
-<h1>Terms of Use</h1>
-<p><strong>Effective date:</strong> [DATE]<br>
-<strong>App:</strong> Funtro<br>
-<strong>Developer:</strong> [YOUR NAME / COMPANY]<br>
-<strong>Contact:</strong> <a href="mailto:[SUPPORT EMAIL]">[SUPPORT EMAIL]</a></p>
+<header class="hero">
+  <div class="topbar">
+    <span class="brand">Funtro</span>
+    <nav>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html" aria-current="page">Terms</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <h1>Terms of Use</h1>
+  <p class="meta">Effective date: [DATE] · Developer: [YOUR NAME / COMPANY] · Contact: [SUPPORT EMAIL]</p>
+</header>
 
-<p>These terms govern your use of Funtro. By downloading or using Funtro, you agree to them. If you do not agree, do not use the app.</p>
+<main class="card">
+  <p>These terms govern your use of Funtro. By downloading or using Funtro, you agree to them. If you do not agree, do not use the app.</p>
 
-<h2>1. The service</h2>
-<p>Funtro lets you browse movies and TV series, track what you watch, keep lists and ratings, see personal statistics, and play trivia and puzzle games. Some features, such as Friends, require an account and may change or be removed.</p>
+  <nav class="toc" aria-label="Contents">
+    <strong>Contents</strong>
+    <ol>
+      <li><a href="#service">The service</a></li>
+      <li><a href="#eligibility">Eligibility</a></li>
+      <li><a href="#account">Your account</a></li>
+      <li><a href="#acceptable-use">Acceptable use</a></li>
+      <li><a href="#content">Content and third-party data</a></li>
+      <li><a href="#ip">Intellectual property</a></li>
+      <li><a href="#games">Games and scores</a></li>
+      <li><a href="#disclaimer">Disclaimer</a></li>
+      <li><a href="#liability">Limitation of liability</a></li>
+      <li><a href="#termination">Termination</a></li>
+      <li><a href="#apple">Apple</a></li>
+      <li><a href="#changes">Changes</a></li>
+      <li><a href="#law">Governing law</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </nav>
 
-<h2>2. Eligibility</h2>
-<p>You must be old enough to form a binding contract in your country, or have permission from a parent or guardian.</p>
+  <h2 id="service">1. The service</h2>
+  <p>Funtro lets you browse movies and TV series, track what you watch, keep lists and ratings, see personal statistics, and play trivia and puzzle games. Some features, such as Friends, require an account and may change or be removed.</p>
 
-<h2>3. Your account</h2>
-<p>If you sign in, you are responsible for keeping your sign-in methods secure and for activity under your account. You must provide accurate profile information and must not impersonate another person. You can delete your account at any time from Profile › Account.</p>
+  <h2 id="eligibility">2. Eligibility</h2>
+  <p>You must be old enough to form a binding contract in your country, or have permission from a parent or guardian.</p>
 
-<h2>4. Acceptable use</h2>
-<p>You agree not to:</p>
-<ul>
-  <li>Use the app for unlawful purposes or to harass, abuse or threaten other users</li>
-  <li>Send unsolicited messages or spam through Friends or recommendations</li>
-  <li>Attempt to access other users' data, or interfere with or reverse engineer the service</li>
-  <li>Scrape, copy or redistribute movie data or images obtained through the app</li>
-</ul>
-<p>We may suspend or remove accounts that break these rules.</p>
+  <h2 id="account">3. Your account</h2>
+  <p>If you sign in, you are responsible for keeping your sign-in methods secure and for activity under your account. You must provide accurate profile information and must not impersonate another person. You can delete your account at any time from Profile › Account.</p>
 
-<h2>5. Content and third-party data</h2>
-<p>Movie and TV information, posters, images and trailers are provided by TMDB (The Movie Database) and remain the property of their owners. This product uses the TMDB API but is not endorsed or certified by TMDB. Trailer links open third-party sites (such as YouTube), which have their own terms.</p>
-<p>Your personal library, ratings and notes belong to you. By sharing content with friends through the app, you allow it to be displayed to the people you choose.</p>
+  <h2 id="acceptable-use">4. Acceptable use</h2>
+  <p>You agree not to:</p>
+  <ul>
+    <li>Use the app for unlawful purposes or to harass, abuse or threaten other users</li>
+    <li>Send unsolicited messages or spam through Friends or recommendations</li>
+    <li>Attempt to access other users' data, or interfere with or reverse engineer the service</li>
+    <li>Scrape, copy or redistribute movie data or images obtained through the app</li>
+  </ul>
+  <p>We may suspend or remove accounts that break these rules.</p>
 
-<h2>6. Intellectual property</h2>
-<p>The Funtro name, logo, design and software are owned by [YOUR NAME / COMPANY] and protected by law. We grant you a personal, non-exclusive, non-transferable licence to use the app for personal, non-commercial purposes.</p>
+  <h2 id="content">5. Content and third-party data</h2>
+  <p>Movie and TV information, posters, images and trailers are provided by TMDB (The Movie Database) and remain the property of their owners. This product uses the TMDB API but is not endorsed or certified by TMDB. Trailer links open third-party sites (such as YouTube), which have their own terms.</p>
+  <p>Your personal library, ratings and notes belong to you. By sharing content with friends through the app, you allow it to be displayed to the people you choose.</p>
 
-<h2>7. Games and scores</h2>
-<p>Scores, XP, levels and badges are for entertainment only. We may reset or adjust them to fix bugs or balance games.</p>
+  <h2 id="ip">6. Intellectual property</h2>
+  <p>The Funtro name, logo, design and software are owned by [YOUR NAME / COMPANY] and protected by law. We grant you a personal, non-exclusive, non-transferable licence to use the app for personal, non-commercial purposes.</p>
 
-<h2>8. Disclaimer</h2>
-<p>Funtro is provided "as is" and "as available", without warranties of any kind. Movie information may be incomplete or inaccurate. We do not guarantee uninterrupted or error-free service.</p>
+  <h2 id="games">7. Games and scores</h2>
+  <p>Scores, XP, levels and badges are for entertainment only. We may reset or adjust them to fix bugs or balance games.</p>
 
-<h2>9. Limitation of liability</h2>
-<p>To the maximum extent permitted by law, [YOUR NAME / COMPANY] is not liable for indirect, incidental or consequential damages, or for loss of data, arising from your use of Funtro. Our total liability is limited to the amount you paid for the app, if any.</p>
+  <h2 id="disclaimer">8. Disclaimer</h2>
+  <p>Funtro is provided "as is" and "as available", without warranties of any kind. Movie information may be incomplete or inaccurate. We do not guarantee uninterrupted or error-free service.</p>
 
-<h2>10. Termination</h2>
-<p>You may stop using Funtro at any time by deleting the app and, if applicable, your account. We may suspend or end access to the service if you breach these terms.</p>
+  <h2 id="liability">9. Limitation of liability</h2>
+  <p>To the maximum extent permitted by law, [YOUR NAME / COMPANY] is not liable for indirect, incidental or consequential damages, or for loss of data, arising from your use of Funtro. Our total liability is limited to the amount you paid for the app, if any.</p>
 
-<h2>11. Apple</h2>
-<p>These terms are between you and [YOUR NAME / COMPANY], not Apple. Apple has no obligation to provide maintenance or support for Funtro. If the app fails to meet a warranty, you may notify Apple for a refund of the purchase price, if any. Apple is not responsible for any third-party claims about the app.</p>
+  <h2 id="termination">10. Termination</h2>
+  <p>You may stop using Funtro at any time by deleting the app and, if applicable, your account. We may suspend or end access to the service if you breach these terms.</p>
 
-<h2>12. Changes</h2>
-<p>We may update these terms. Continued use after changes means you accept the updated terms.</p>
+  <h2 id="apple">11. Apple</h2>
+  <p>These terms are between you and [YOUR NAME / COMPANY], not Apple. Apple has no obligation to provide maintenance or support for Funtro. If the app fails to meet a warranty, you may notify Apple for a refund of the purchase price, if any. Apple is not responsible for any third-party claims about the app.</p>
 
-<h2>13. Governing law</h2>
-<p>These terms are governed by the laws of [JURISDICTION], without regard to conflict-of-law rules.</p>
+  <h2 id="changes">12. Changes</h2>
+  <p>We may update these terms. Continued use after changes means you accept the updated terms.</p>
 
-<h2>14. Contact</h2>
-<p><a href="mailto:[SUPPORT EMAIL]">[SUPPORT EMAIL]</a></p>
+  <h2 id="law">13. Governing law</h2>
+  <p>These terms are governed by the laws of [JURISDICTION], without regard to conflict-of-law rules.</p>
+
+  <h2 id="contact">14. Contact</h2>
+  <p><a href="mailto:[SUPPORT EMAIL]">[SUPPORT EMAIL]</a></p>
+</main>
+
+<footer>
+  Funtro uses the TMDB API but is not endorsed or certified by TMDB.
+</footer>
 </body>
 </html>
